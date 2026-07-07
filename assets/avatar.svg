@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="avatarBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8a6eff"/>
+      <stop offset="100%" stop-color="#ff6b9d"/>
+    </linearGradient>
+    <linearGradient id="snakeBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="96" fill="url(#avatarBg)"/>
+
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+
+  <!-- decorative coiling snake motif -->
+  <path d="M40 130 C 55 95, 90 150, 105 110 C 118 78, 145 100, 150 70"
+        fill="none" stroke="url(#snakeBody)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="150" cy="70" r="7" fill="#ffffff" fill-opacity="0.9"/>
+
+  <!-- initial -->
+  <text x="100" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+        font-size="72" font-weight="700" fill="#ffffff" fill-opacity="0.96">S</text>
+</svg>
